@@ -1,0 +1,25 @@
+print('Olá, Mundo!')
+print(42)
+print(3.14)
+nome = 'ana'
+idade = 20
+print(nome)
+print(idade)
+print('Meu nome é', nome )
+print('Tenho', idade, 'anos')
+nome = input('Qual é o seu nome? ')
+print('Prazer em te conhecer', nome,'!')
+idade = int(input('Quantos anos você tem?' ))
+print('Ano que vem você terá', idade + 1)
+preço = float(input('Qual o preço do produto? '))
+print('Com 10 reais a mais fica ',preço + 10)
+print('tenho', str(idade) ,'anos')
+print('tenho',idade,'anos')
+a = input('Digite um numero: ')
+b = input('Digite outro numero: ')
+print('O resultado é',a + b)
+a = int(input('Digite um numero: '))
+b = int(input('Digite outro numero: '))
+print('O resultado é',a + b)
+
+
