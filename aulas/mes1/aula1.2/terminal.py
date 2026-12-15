@@ -1,0 +1,1 @@
+print('Criado pelo terminal!')
