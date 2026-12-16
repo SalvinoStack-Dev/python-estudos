@@ -1,0 +1,6 @@
+print(10 / 5)
+print(10 // 4)
+print(10  % 4)
+print(1 + 2 ** 3)
+print(3 != 3)
+print('7' == 7)

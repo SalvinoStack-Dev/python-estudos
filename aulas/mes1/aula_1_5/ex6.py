@@ -1,0 +1,5 @@
+valor = float(input('Qual o valor da conta? '))
+pessoas = int(input('Quantas pessoas na mesa? '))
+valor_total = (valor * 1.1)
+total_a_pagar = (valor_total / pessoas)
+print('Cada pessoa irá pagar',total_a_pagar,'reais, o valor passa de 50? ',total_a_pagar > 50)
